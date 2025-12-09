@@ -1,0 +1,23 @@
+### Test 1: Finance Check
+POST http://localhost:8080/api/query
+Content-Type: application/json
+
+{
+    "text": "List all devices located in Manchester, US"
+}
+
+### Test 2: Security Check
+POST http://localhost:8080/api/query
+Content-Type: application/json
+
+{
+    "text": "Show me devices where Intune status is Warning"
+}
+
+### Test 2: everything
+POST http://localhost:8080/api/query
+Content-Type: application/json
+
+{
+    "text": "Show me everything"
+}

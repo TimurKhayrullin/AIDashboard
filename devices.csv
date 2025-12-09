@@ -1,0 +1,19 @@
+device_name,os_type,last_online,location,tags,last_user,intune_status,sccm_status,def_atp_status,onprem_ad_connected,azure_ad_connected,servicenow_connected
+BAM-001-0015D,macOS,2023-10-15 14:30:00,"Manchester, US",,Jayne Bird,Warning,Healthy,Healthy,true,true,true
+BAM-001-01PUD,Windows,2023-11-10 09:15:00,"Manchester, US",Finance,Rosie Brown,Warning,Warning,Warning,true,true,true
+BAM-001-02CGN,Windows,2023-11-13 18:45:00,"City of Westminster, GB",,Leigh Jones,Healthy,Healthy,Healthy,true,true,true
+BAM-001-032C5,Windows,2023-11-14 10:00:00,"Coney Island, US",Finance,Emma Morris,Disconnected,Healthy,Healthy,true,false,false
+BAM-001-0372J,macOS,2023-11-13 11:20:00,"Manchester, US",,Wayne Thomas,Disconnected,Warning,Healthy,true,false,true
+BAM-001-046ON,macOS,2023-11-04 16:00:00,"City of Westminster, GB",,Angela Cartwright,Healthy,Error,Healthy,true,true,true
+BAM-001-07IZU,Windows,2023-11-14 08:30:00,"City of Westminster, GB",,James Clarke,Healthy,Healthy,Error,false,true,true
+BAM-001-07OUQ,macOS,2023-11-12 13:45:00,"City of Westminster, GB",,Terry Whittaker,Warning,Healthy,Error,true,true,true
+BAM-001-07WLQ,Windows,2023-11-14 12:10:00,"City of Westminster, GB",,Rosie Daniels,Disconnected,Disconnected,Healthy,true,false,true
+BAM-001-08DUE,Windows,2023-10-15 09:00:00,"City of Westminster, GB",Finance,James Scott,Warning,Warning,Warning,true,true,true
+BAM-001-098UU,Windows,2023-11-14 14:20:00,"City of Westminster, GB",,Ben Fisher,Healthy,Error,Healthy,true,true,true
+BAM-001-09LYR,Windows,2023-11-08 10:15:00,"Manchester, US",Finance,Rosemary Clayton,Healthy,Disconnected,Healthy,true,false,true
+BAM-001-0AXVM,macOS,2023-11-14 09:45:00,"City of Westminster, GB",,Timothy Anderson,Error,Warning,Healthy,true,true,true
+BAM-001-0DTWZ,Windows,2023-11-14 11:30:00,"City of Westminster, GB",,Ellie White,Healthy,Warning,Healthy,true,true,true
+BAM-001-0DUDH,macOS,2023-11-14 15:00:00,"City of Westminster, GB",,Michael Naylor,Healthy,Error,Error,true,true,true
+BAM-001-0E2U2,Linux,2023-11-13 16:20:00,"Coney Island, US",,Jodie Smith,Healthy,Disconnected,Warning,true,true,true
+BAM-001-0E85V,Windows,2023-11-07 10:00:00,"Tunis, TN",Finance,Sophie Gregory,Disconnected,Error,Error,false,true,true
+BAM-001-0HKT4,Linux,2023-11-07 14:10:00,"Manchester, US",VM,Sally Fletcher,Healthy,Healthy,Healthy,true,true,false

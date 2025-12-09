@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  # Service 1: The PostgreSQL Database
+  db:
+    image: postgres:15-alpine
+    container_name: dashboard_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: threataware_db
+    ports:
+      - "5432:5432"
+    volumes:
+      # Persist data so it survives restarts
+      - postgres_data:/var/lib/postgresql/data
+      # AUTOMATICALLY RUN your schema.sql on first startup
+      - ./schema.sql:/docker-entrypoint-initdb.d/1_init.sql
+      # Mount the CSV so you can import it easily later if needed
+      - ./devices.csv:/tmp/devices.csv
+
+  # Service 2: Your C# Web API
+  api:
+    build: .
+    container_name: dashboard_api
+    depends_on:
+      - db
+    ports:
+      - "8080:8080"
+    environment:
+      # Override the connection string to talk to the 'db' container
+      - ConnectionStrings__PostgresConnection=Host=db;Database=threataware_db;Username=admin;Password=password123
+      # Pass your API Keys (Replace these or use a .env file)
+      - LLM__OpenAI__ApiKey=PUT-KEY-HERE
+      - LLM__Gemini__ApiKey=AIzaSy-YOUR-KEY-HERE
+  
+  ui:
+    build: ./DashboardUI
+    container_name: dashboard_ui
+    depends_on:
+      - api
+    ports:
+      - "5001:80"  # Map your Mac's port 5000 -> Container's port 80 (Nginx default)
+
+volumes:
+  postgres_data:
